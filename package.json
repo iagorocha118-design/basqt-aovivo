@@ -1,0 +1,9 @@
+{
+  "name": "ebasket-sniper-superbet-v3-live",
+  "version": "8.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Superbet V3 live ready"
+  },
+  "dependencies": {}
+}
